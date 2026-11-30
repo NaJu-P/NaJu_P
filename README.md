@@ -5,11 +5,10 @@
 </p>
 
 ## 👨🏻‍💻 Acerca de mi
-💡 Me gusta explorar nuevas tecnologías, desarrollar soluciones de software y crear soluciones rápidas y creativas.  
-🎓 I'm currently studying Computer Science and Mathematics at the University of Massachusetts Amherst.  
+💡 Me gustaria ser soporte TI     
 🌱 I'm on track for learning more about Artificial Intelligence, Systems Design, and Cloud Architecture.  
 ✍️ In my free time, I pursue Graphic Design and Blog Writing as hobbies/side hustles.  
-💬 Feel free to reach out to me for pro bono consulting, volunteering, or just for an interesting discussion.     
+💬      
 
 ---
 

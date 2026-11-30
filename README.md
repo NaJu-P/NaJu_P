@@ -1,15 +1,17 @@
 <h1 align="center">Hi 👋, I'm NaJu-P</a></h1>
 
 ## 👨🏻‍💻 Acerca de mi
-💡 Soy soporte TI de mesa de ayuda de nivel 1.
+💡 Soy soporte TI de mesa de ayuda de nivel 1 basado en desarrollo de software.
 
 🌱 Entusiasta en ser ingeniero cloud y estoy aprendiendo:
-- Azure microsoft
 - Amazon web services
 
 Fanatico de php
 
-Puedes escribirme con gusto te respondere. 
+Puedes contactarme tanto LinkelIn o gmail en cualquier de los dos canales te respondere con gusto. 
+
+Mis repositorios que te recomendaria ver:
+
 
 ---
 

@@ -1,10 +1,18 @@
 <h1 align="center">Hi 👋, I'm NaJu-P</a></h1>
 
 ## 👨🏻‍💻 Acerca de mi
-💡 Me gustaria ser soporte TI     
-🌱 I'm on track for learning more about Artificial Intelligence, Systems Design, and Cloud Architecture.  
-✍️ In my free time, I pursue Graphic Design and Blog Writing as hobbies/side hustles.  
-💬      
+💡 Soy soporte TI de mesa de ayuda de nivel 1.
+
+🌱 Entusiasta en ser ingeniero cloud y estoy aprendiendo:
+- Azure microsoft
+- Amazon web services
+
+Fanatico de php
+
+Puedes escribirme con gusto te respondere. 
+
+Conctatame:
+gmail: <a a href="mailto:juan20cyber@gmail.com" target="_blank">juan20cyber@gmail.com</a>
 
 ---
 
@@ -39,6 +47,9 @@
 </p>
 
 <a a href="mailto:juan20cyber@gmail.com" target="_blank">juan20cyber@gmail.com</a>
+
+Graficos de github:
+
 
 ---
 

@@ -1,21 +1,15 @@
-<h1 align="center">Hi 👋, I'm <a href="https://100rabhcsmc.github.io/Me.io/" target="blank">NaJu_P</a></h1>
+<h1 align="center">Hi 👋, I'm NaJu-P</a></h1>
 
 <p align="center">
   <img src="https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg" alt="Snake Game"/>
 </p>
 
-## 👨🏻‍💻 About Me
-💡 I like to explore new technologies and develop software solutions and quick hacks.  
+## 👨🏻‍💻 Acerca de mi
+💡 Me gusta explorar nuevas tecnologías, desarrollar soluciones de software y crear soluciones rápidas y creativas.  
 🎓 I'm currently studying Computer Science and Mathematics at the University of Massachusetts Amherst.  
 🌱 I'm on track for learning more about Artificial Intelligence, Systems Design, and Cloud Architecture.  
 ✍️ In my free time, I pursue Graphic Design and Blog Writing as hobbies/side hustles.  
-💬 Feel free to reach out to me for pro bono consulting, volunteering, or just for an interesting discussion.  
-✉️ You can email me at **avsingh@umass.edu** and I'll try to respond as soon as I can.  
-📄 Check out my [Résumé](https://www.adityavsingh.com/resume.html) for more details about me. I'm open to feedback and suggestions!  
-
-<a target="_blank" align="center">
-  <img align="right" height="400" width="400" alt="Profile Image" src="https://i.pinimg.com/originals/c4/e2/f9/c4e2f99d6a607a1323dedfb76c89bca3.jpg">
-</a>
+💬 Feel free to reach out to me for pro bono consulting, volunteering, or just for an interesting discussion.     
 
 ---
 

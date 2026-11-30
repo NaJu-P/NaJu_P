@@ -38,7 +38,7 @@
   </a>
 </p>
 
-<p>Mi correo: juan20cyber@gmail.com</p>
+<p>Mi correo: <a>juan20cyber@gmail.com</a></p>
 
 ---
 

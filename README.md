@@ -38,7 +38,7 @@
   </a>
 </p>
 
-<a a href="mailto:juan20cyber@gmail.com" target="_blank" ></a>
+<a a href="mailto:juan20cyber@gmail.com" target="_blank">juan20cyber@gmail.com</a>
 
 ---
 

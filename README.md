@@ -11,9 +11,6 @@ Fanatico de php
 
 Puedes escribirme con gusto te respondere. 
 
-Conctatame:
-gmail: <a a href="mailto:juan20cyber@gmail.com" target="_blank">juan20cyber@gmail.com</a>
-
 ---
 
 ### 🌱 I’m currently learning Full-Stack Web Development
@@ -45,6 +42,8 @@ gmail: <a a href="mailto:juan20cyber@gmail.com" target="_blank">juan20cyber@gmai
     <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/VSCode-Dark.svg" alt="VS Code" width="40" height="40"/>
   </a>
 </p>
+
+Conctatame:
 
 <a a href="mailto:juan20cyber@gmail.com" target="_blank">juan20cyber@gmail.com</a>
 

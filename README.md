@@ -1,9 +1,5 @@
 <h1 align="center">Hi 👋, I'm NaJu-P</a></h1>
 
-<p align="center">
-  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg" alt="Snake Game"/>
-</p>
-
 ## 👨🏻‍💻 Acerca de mi
 💡 Me gustaria ser soporte TI     
 🌱 I'm on track for learning more about Artificial Intelligence, Systems Design, and Cloud Architecture.  
@@ -45,5 +41,5 @@
 ---
 
 <p align="center">
-  <img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" height="220px"/>
+  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg" alt="Snake Game"/>
 </p>

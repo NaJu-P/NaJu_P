@@ -38,7 +38,7 @@
   </a>
 </p>
 
-<p>Mi correo: <a>juan20cyber@gmail.com</a></p>
+<a a href="mailto:juan20cyber@gmail.com" target="_blank" ></a>
 
 ---
 
